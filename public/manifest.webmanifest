@@ -1,0 +1,11 @@
+{
+  "name": "Simplora AI",
+  "short_name": "Simplora",
+  "description": "Complex knowledge. Made simple.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111716",
+  "theme_color": "#111716",
+  "orientation": "portrait-primary",
+  "icons": []
+}
