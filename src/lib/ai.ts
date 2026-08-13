@@ -1,7 +1,7 @@
 import { supabase } from './supabase';
 
 const tutorUrl = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/simplora-tutor`;
-const createUrl = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/super-worker`;
+const createUrl = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/simplora-create`;
 async function callEdgeFunction(url: string, body: Record<string, unknown>): Promise<{ ok: true; data: Record<string, unknown> } | { ok: false; error: string; needsSetup?: boolean }> {
   const { data: { session } } = await supabase.auth.getSession();
   if (!session) return { ok: false, error: 'Please sign in to use this feature.' };
